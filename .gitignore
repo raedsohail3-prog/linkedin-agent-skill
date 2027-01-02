@@ -3,3 +3,22 @@ __pycache__/
 *.pyc
 .venv/
 *.tmp
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+
+# Claude Code local settings and session state
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
+
+# Local state written by the imported skills
+.superpowers/
+.worktrees/
